@@ -9,7 +9,7 @@
 import Foundation
 
 /// Base Coordinator Protocol
-public protocol Coordinator: class{    
+public protocol DJWCoordinatorP: class{    
     func start()
     func kill()
 }
